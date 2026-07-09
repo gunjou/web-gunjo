@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --gsf-moss: #ccd5ae; /* Hijau lumut muda */
+    --gsf-sage: #e9edc9; /* Hijau sage terang */
+    --gsf-cream: #fefae0; /* Cream (sangat cocok untuk background) */
+    --gsf-sand: #faedcd; /* Warna pasir/gandum hangat */
+    --gsf-bronze: #d4a373; /* Cokelat perunggu (bagus untuk aksen/button) */
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  /* Menggunakan warna gsf-cream sebagai background default website */
+  background-color: var(--gsf-sage);
+  /* Memberikan warna teks default yang kontras dengan background cream */
+  color: #1e293b;
+}
+
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(212, 163, 115, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 163, 115, 0.15) 1px, transparent 1px);
+}
